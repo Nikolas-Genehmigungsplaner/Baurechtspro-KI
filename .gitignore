@@ -1,0 +1,16 @@
+# Virtuelle Umgebung
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Lokale IDE Dateien
+.vscode/
+.idea/
+
+# Datenbanken / temporäre Dateien
+*.sqlite
+*.db
+chroma_db_nccn/
